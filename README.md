@@ -15,7 +15,7 @@ Hello, I'm Emanuel, a passionate about new technologies! <a href="https://www.ga
 - 📫 How to reach me: emanuelcascone@gmail.com
 - ⚡ Fun fact: I love music, languages, animes, classic books and playing piano/guitar.
 - I have:
-  - [tesify](https://tesify.app) (+20.000 users)
+  - [tesify](https://tesify.app) (+50.000 users)
   - [iquit](https://iquitnow.life) (1st app on playstore searching iquit)
   - [Authenova](https://authenova.site) (1st mcp seo authomation with high quality)
   - [CampaignOS](https://campaignos.site) (full authomation platform for marketing)
